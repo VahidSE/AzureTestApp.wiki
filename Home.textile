@@ -1,5 +1,5 @@
-**Idea:** 
-The idea is simple. In day-to-day life, I spend most of the time in notes, to-do's, expense and habit tracking. The list is endless. I want to see them all in a single place. At the same time as a programmer, I want to upskill myself. Now, I want to explore new technologies with this simple idea. I can learn and build an application at the same time.
+**Idea:**
+The idea is simple. In day-to-day life, I spend most of the time in notes, to-do's, expense and habit tracking. I want to see them all in a single place. At the same time as a programmer, I want to upskill myself. Now, I want to explore new technologies with this simple idea. I can learn and build an application at the same time.
 
 **Technologies:** 
 C#, .NET core web API, Blazor, MAUI for mobile application, Azure for hosting. For now, **focus is completely on web API and web application**.  
