@@ -5,8 +5,10 @@ The idea is simple. In day-to-day life, I spend most of the time in notes, to-do
 C#, .NET core web API, Blazor, MAUI for mobile application, Azure for hosting. For now, **focus is completely on web API and web application**.  
 
 **Status:** 
-28/6/2025 - Now API is more secure with JWT token authentication. The relevant code changes are in progress. App is not working for now, as token mechanism for API calls yet to write.
+**02/7/2025** - Token mechanism is working as expected. Now, planning to make it user specific. It requires API changes and application changes as well 
+
+**28/6/2025** - Now API is more secure with JWT token authentication. The relevant code changes are in progress. App is not working for now, as token mechanism for API calls yet to write.
  
-22/6/2025 - It is in beta phase. Functionalities like task management, expense tracker, habit log are available. Soon, User specific application will be available for use.
+**22/6/2025** - It is in beta phase. Functionalities like task management, expense tracker, habit log are available. Soon, User specific application will be available for use.
 
 If you are interested, pull the code and add features you love. We can create a minimalistic application.
